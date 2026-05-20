@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        #head1{
+            color: seagreen;
+
+        }
+        .center{
+            text-align: center;
+        }
+
+    ul li{
+        float: left;
+        border-right: 1px solid white;
+    }
+        ul{
+           list-style-type: none;
+           margin: 0;
+           padding: 0;
+           overflow: hidden;
+           background-color: rgb(230, 235, 226);
+        }
+    
+    ul a{
+        display: block;
+        color: white;
+        text-align: center;
+    }
+    ul li a.active{
+        background-color: chartreuse;
+    }
+</style>
+</head>
+<body>
+    
+    <ul>
+        <li> <a href="https://nestdigital.com/contact/">home </a></li>
+        <li> <a href="https://nestdigital.com/about/">about </a></li>
+        <li> <a href="https://nestdigital.com/contact/">contact us </a></li>
+        <li> <a href="amore"> more</a></li>
+    </ul>
+        <h1 id:" haed1">Welcome to nest digital</h1>
+        <h1 class="center"> nest digital</h1>
+       <p>we are loading a digital platform The NeST Group of Companies, 
+        with our head-quarters at Kochi (Cochin),</p>
+        <p style="color: darksalmon;">Be the global leader in providing end-to-end solutions in engineering and manufacturing for both hardware and software products in the high value added markets, satisfy our customers with innovative technology and superior quality, value and service</p>
+        <img src="data:image/png;base64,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"
+        alt="visit">
+    <a href="https://nestdigital.com/">visite out site</a>
+    <ul>
+        <li>service</li>
+        <li>contact us</li>
+    </ul>
+    <ul>
+        <li> <a href="">digital marketing </a></li>
+        <li> <a href="">web development </a></li>
+        <li> <a href="">content cretion </a></li>
+    </ul>
+
+</body>
+
+</html>

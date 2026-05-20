@@ -1,0 +1,68 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    
+
+
+}
+.skills{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    background-color: #f5f5f5;
+    
+}
+.skills h1{
+    font-size: 3em;
+    margin-bottom: 0.5em;
+    color: #333;
+    
+    
+}
+.skills ul{
+    list-style-type: none;
+    padding: 0;
+    max-width: 600px;
+    color: #555;
+}
+.skills ul li{
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    
+}
+.skills ul li::before{
+    content: "✓";
+    color: #007bff;
+    margin-right: 10px;
+}
+h3{
+    font-size: 1.5em;
+    margin-top: 30px;
+    color: #333;
+    text-align: center;
+    text-decoration: underline cadetblue;
+
+}
+li{
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    color: #555;
+    text-align: center;
+    display: block;
+}
+h1{
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #0e0aee;
+}
+p{
+    font-size: 1.2em;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #022b46;
+}
